@@ -14,6 +14,10 @@ void PhanSo::Nhap()
 void PhanSo::Xuat()
 {
     this->RutGon();
+    if (this->iMau==0) {
+        cout<<"INVALID";
+        return;
+    }
     cout<<iTu;
     if (iTu!=0&&iMau!=1)
     cout<<"/"<<iMau;
@@ -77,4 +81,3 @@ int PhanSo::SoSanh(PhanSo a)
 {
    return this->iTu*a.iMau-this->iMau*a.iTu;
 }
-
